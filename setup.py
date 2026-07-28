@@ -126,15 +126,15 @@ install_requires = [
     "requests-toolbelt",
     "requests-unixsocket",
     "requests",
-    # pin setuptools<66 (CRAFT-1598)
-    "setuptools<66",
+    # pin setuptools<84 (CRAFT-1598)
+    "setuptools<84",
     "simplejson",
     "snap-helpers",
     "tabulate",
     "toml",
     "tinydb",
     "typing-extensions",
-    "urllib3<2",  # requests-unixsocket does not yet work with urllib3 v2.0+
+    "urllib3<3",  # requests-unixsocket does not yet work with urllib3 v2.0+
 ]
 
 try:
